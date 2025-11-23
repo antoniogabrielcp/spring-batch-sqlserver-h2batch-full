@@ -1,0 +1,32 @@
+spring:
+  main:
+    allow-bean-definition-overriding: true
+  datasource:
+    app:
+      url: jdbc:sqlserver://localhost:1433;databaseName=AppDB;encrypt=false
+      driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+      username: sa
+      password: YourPassword123
+
+    batch:
+      url: jdbc:h2:mem:batchdb;DB_CLOSE_DELAY=-1
+      driver-class-name: org.h2.Driver
+      username: sa
+      password:
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.SQLServerDialect
+    show-sql: true
+
+
+batch:
+  jdbc:
+    initialize-schema: never
+
+h2:
+  console:
+    enabled: true

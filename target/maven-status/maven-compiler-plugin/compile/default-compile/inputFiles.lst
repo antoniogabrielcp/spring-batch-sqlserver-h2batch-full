@@ -1,0 +1,8 @@
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-sqlserver-h2batch-full/src/main/java/com/example/batch/config/AppDataSourceConfig.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-sqlserver-h2batch-full/src/main/java/com/example/batch/config/BatchConfig.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-sqlserver-h2batch-full/src/main/java/com/example/batch/job/PersonJobConfig.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-sqlserver-h2batch-full/src/main/java/com/example/batch/repo/PersonRepository.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-sqlserver-h2batch-full/src/main/java/com/example/batch/SpringBatchSqlServerH2BatchApplication.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-sqlserver-h2batch-full/src/main/java/com/example/batch/config/BatchDataSourceConfig.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-sqlserver-h2batch-full/src/main/java/com/example/batch/config/BatchSchemaInitializer.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-sqlserver-h2batch-full/src/main/java/com/example/batch/model/Person.java
